@@ -1,0 +1,4 @@
+[submodule "Plugins/GravityFields"]
+	path = Plugins/GravityFields
+	url = ../GravityFieldsProject.git
+	branch = main
